@@ -9,6 +9,10 @@ Os materiais são feitos a partir de aulas, cursos e leituras e cobrem tanto o c
 | Pasta | Tema | Arquivos |
 |---|---|---|
 | [`01-datajud`](01-datajud/) | Jurimetria: conceito e metodologia, o problema do acesso aos dados judiciais e o uso da API pública do DataJud (Resolução CNJ n. 331/2020) | [Leitura no GitHub](01-datajud/material-datajud.md) · `.docx` com formatação ABNT |
+| [`02-modelos-preditivos`](02-modelos-preditivos/) | Modelos preditivos: jurimetria em empresas, aprendizado estatístico, sobreajuste, treino e teste, métricas e interpretabilidade (art. 20 da LGPD) | [Leitura no GitHub](02-modelos-preditivos/material-modelos-preditivos.md) · `.docx` com formatação ABNT |
+| [`03-provisionamento-acordo`](03-provisionamento-acordo/) | Provisionamento e estratégia de acordo: CPC 25, valor esperado, calibração de provisões e simulação de acordos | [Leitura no GitHub](03-provisionamento-acordo/material-provisionamento-acordo.md) · `.docx` com formatação ABNT |
+
+Os materiais 02 e 03 foram elaborados a partir das aulas do curso **Introdução à Jurimetria** do NDTJ/PUC-SP, de Julio Trecenti, publicadas sob licença MIT em [ndtj/main-jurimetria](https://github.com/ndtj/main-jurimetria). As figuras são reproduzidas dessas aulas, com indicação de fonte.
 
 ## Fontes principais
 
