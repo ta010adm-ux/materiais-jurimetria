@@ -1,0 +1,34 @@
+{
+  "nome": "financiamento_estudantil_bh",
+  "descricao": "Tempo e resultado até a 1ª sentença em ações de cláusulas abusivas e financiamento estudantil nas varas cíveis de Belo Horizonte, com os credores fora do SFN identificados pelo DJEN.",
+  "tribunal": "TJMG",
+  "periodo": ["2022-01-01", "hoje"],
+  "pasta": "dados/estudo_bh",
+  "prefixo": "bh3",
+
+  "datajud": {
+    "graus": ["G1"],
+    "municipios_ibge": [3106200],
+    "assuntos": [11974, 12925]
+  },
+
+  "djen": {
+    "partes": [
+      {"rotulo": "Raydan", "nomes": ["Raydan Credito e Cobranca"]},
+      {"rotulo": "NM Pagamentos", "nomes": ["NM Pagamentos e Corretora de Seguros"]}
+    ],
+    "termos": ["financiamento estudantil privado", "credito educativo",
+               "Lei de Usura", "Decreto 22.626", "nao integrante do Sistema Financeiro Nacional",
+               "fora do Sistema Financeiro Nacional"],
+    "_termos": "Os termos de usura e SFN trazem casos de qualquer credor fora do SFN (factoring, agiotagem, cobrança), não só de ensino. Cada processo guarda qual busca o achou, para separar os grupos na análise.",
+    "completar": "descobertos",
+    "_a_confirmar": "Creditar: a busca pelo nome traz factorings, intermediadoras e promotoras sem relação com ensino. Antes de incluir, informe a razão social exata (ou o CNPJ) e ponha em 'partes' com 'aceitar' restrito."
+  },
+
+  "universo": {
+    "graus": ["G1"],
+    "orgao_incluir": "Vara C[ií]vel da Comarca de Belo Horizonte",
+    "orgao_excluir": "Juizado|JESP|Fazenda|Sucess|Fam[ií]lia|Inf[aâ]ncia",
+    "fonte": "todos"
+  }
+}

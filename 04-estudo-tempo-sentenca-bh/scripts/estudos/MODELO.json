@@ -1,0 +1,37 @@
+{
+  "_ajuda": "Copie este arquivo para estudos/<nome>.json e preencha. Campos com _ são comentários. Rode: py rodar_estudo.py estudos/<nome>.json",
+
+  "nome": "meu_estudo",
+  "descricao": "A pergunta do estudo, em uma frase.",
+  "tribunal": "TJMG",
+  "periodo": ["2022-01-01", "hoje"],
+  "_pasta_e_prefixo": "Opcionais. Padrão: pasta dados/<nome> e arquivos <nome>_AAAA_MM.csv",
+
+  "datajud": {
+    "_ajuda": "DESCOBRIR pelo DataJud. Use só os filtros que importam; vazio = sem filtro. Códigos da TPU do CNJ.",
+    "graus": ["G1"],
+    "municipios_ibge": [3106200],
+    "assuntos": [11974],
+    "classes": [],
+    "orgaos": []
+  },
+
+  "djen": {
+    "_ajuda": "DESCOBRIR pelo DJEN. 'partes': empresas de interesse (nomes = variações buscadas; aceitar/excluir = regex sobre o nome sem acento e em minúsculas, para descartar homônimos). 'termos': palavras procuradas no texto das intimações. 'advogados': OAB. 'completar': descobertos | todos | amostra:N (quais processos recebem todas as intimações).",
+    "partes": [
+      {"rotulo": "Empresa X", "nomes": ["Empresa X Ltda", "Empresa X S.A."], "aceitar": "empresa x", "excluir": ""}
+    ],
+    "termos": [],
+    "advogados": [],
+    "completar": "descobertos",
+    "pausa_segundos": 1.5
+  },
+
+  "universo": {
+    "_ajuda": "Quem entra na ANÁLISE (o banco guarda tudo o que foi coletado). fonte: todos | djen (só os confirmados pela busca de partes/termos no DJEN).",
+    "graus": ["G1"],
+    "orgao_incluir": "Vara C[ií]vel",
+    "orgao_excluir": "Juizado|JESP|Fazenda|Sucess|Fam[ií]lia|Inf[aâ]ncia",
+    "fonte": "todos"
+  }
+}

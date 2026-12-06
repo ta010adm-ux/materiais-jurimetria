@@ -1,0 +1,5 @@
+comparação,teste,p,grupos ou n
+Tempo até a sentença × vara (varas com n ≥ 30),log-rank (com abertos),0.0,36
+"Tempo × vara (só encerrados, descritivo)",Kruskal-Wallis,0.0,36
+Tempo × assunto (financ. estudantil × demais),log-rank (com abertos),0.4367,2
+Tipo de 1ª sentença × assunto,qui-quadrado,0.0156,6182
